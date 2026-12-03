@@ -3,179 +3,169 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mateo Di Lello — Desarrollador Backend & Sistemas Embebidos</title>
-  <meta name="description" content="Portafolio de Mateo Di Lello. Desarrollo Backend en Java/Spring Boot, Bases de Datos PostgreSQL, Frontend Web y Sistemas IoT con ESP32.">
+  <meta name="description" content="Portfolio de Mateo Di Lello: desarrollo de software, bases de datos y sistemas integrados con electrónica.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Mateo Di Lello | Desarrollo de software</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  <!-- NAVEGACIÓN SUPERIOR -->
   <header class="navbar">
-    <div class="nav-container">
-      <a href="#inicio" class="logo">Mateo<span>.dev</span></a>
-      <nav class="nav-links" aria-label="Navegación principal">
+    <div class="container nav-inner">
+      <a class="logo" href="#inicio">Mateo<span>.dev</span></a>
+      <nav aria-label="Navegación principal">
         <a href="#sobre-mi">Sobre mí</a>
         <a href="#proyectos">Proyectos</a>
-        <a href="#stack">Stack</a>
-        <a href="#contacto" class="btn-nav">Contacto</a>
+        <a href="#conocimientos">Conocimientos</a>
+        <a href="#formacion">Formación</a>
+        <a href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- HERO / PRESENTACIÓN CON FOTO A LA DERECHA -->
-    <section id="inicio" class="hero">
+    <section class="hero" id="inicio">
       <div class="container hero-grid">
-        <div class="hero-content">
-          <span class="badge-estado">17 años</span>
-          <span class="badge-estado">Disponible para pasantías y roles Junior / Trainee</span>
-          
-          <h1>Hola, soy <span>Mateo Di Lello</span></h1>
-          <p class="hero-subtitle">
-            Futuro Técnico en Electrónica orientado al <strong>Desarrollo Backend, Full Stack e Internet de las Cosas (IoT)</strong>. Construyo sistemas completos que conectan hardware embebido con APIs REST y bases de datos relacionales.
-          </p>
-          <div class="hero-actions">
-            <a href="#proyectos" class="btn-primary">Ver Proyectos</a>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-              GitHub (@MateoDiLello)
-            </a>
+        <div>
+          <div class="eyebrow">Estudiante de Electrónica · Desarrollo de software</div>
+          <h1>Hola, soy <span class="accent">Mateo Di Lello</span>.</h1>
+          <p class="lead">Me interesa diseñar y desarrollar sistemas de software, especialmente aquellos que conectan aplicaciones, bases de datos y dispositivos electrónicos. Actualmente estoy formándome en desarrollo backend y trabajando en proyectos propios.</p>
+          <div class="actions">
+            <a class="button primary" href="#proyectos">Ver proyectos</a>
+            <a class="button" href="https://github.com/MateoDiLello" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <!-- Agregar el enlace al CV cuando el PDF esté publicado. -->
           </div>
         </div>
-
-        <div class="hero-image-wrapper">
-          <img src="../media/Mateo.png" alt="Foto de perfil de Mateo Di Lello" class="hero-photo">
+        <div class="profile-frame">
+          <!-- Reemplazar por la ruta real de tu foto. Ejemplo: assets/mateo.jpg -->
+           <img src="../media/Mateo.png" alt="">
         </div>
       </div>
     </section>
 
-
-    <!-- SOBRE MÍ Y FORMACIÓN -->
-    <section id="sobre-mi" class="section">
+    <section class="section-alt" id="sobre-mi">
       <div class="container">
-        <h2 class="section-title">Sobre mí</h2>
-        <div class="about-grid">
-          <div class="card">
-            <h3>Perfil Técnico Híbrido</h3>
-            <p>
-              Resido en <strong>Béccar, San Isidro (Buenos Aires)</strong> y curso la Tecnicatura en Electrónica en la E.E.S.T. N° 3 "15 de Septiembre" (egreso 2027). Combino formación práctica en circuitos, diseño de PCB y microcontroladores con desarrollo autodidacta intensivo en <strong>Java, Spring Boot y PostgreSQL</strong>.
-            </p>
-            <p style="margin-top: 12px;">
-              Me apasiona entender cómo funciona un sistema de punta a punta: desde la señal eléctrica de un sensor hasta la consulta SQL y la interfaz que usa el usuario final.
-            </p>
-          </div>
-
-          <div class="card">
-            <h3>Formación & Enfoque</h3>
-            <ul class="timeline-list">
-              <li>
-                <strong>Tecnicatura en Electrónica</strong>
-                <span>E.E.S.T. N° 3 "15 de Septiembre" • 2021 – 2027</span>
-              </li>
-              <li>
-                <strong>Desarrollo Backend & Datos</strong>
-                <span>Java, Spring Boot, APIs REST, PostgreSQL, SQL</span>
-              </li>
-              <li>
-                <strong>Sistemas Embebidos & Web</strong>
-                <span>ESP32 (C/C++), PlatformIO, HTML5, CSS3, JavaScript</span>
-              </li>
-            </ul>
-          </div>
+        <h2>Sobre mí</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Perfil</h3>
+            <p>Soy estudiante de la Tecnicatura en Electrónica en la E.E.S.T. N.º 3 “15 de Septiembre”, con egreso previsto para 2027. Mi formación combina fundamentos de electrónica, circuitos y microcontroladores con aprendizaje autodidacta de programación.</p>
+            <p>Me interesa comprender cómo se diseña un sistema completo: desde la adquisición de datos en un dispositivo hasta su procesamiento, almacenamiento y presentación en una aplicación.</p>
+          </article>
+          <article class="card">
+            <h3>Qué busco</h3>
+            <p>Estoy interesado en oportunidades de aprendizaje y primeras experiencias profesionales relacionadas con desarrollo de software, backend o sistemas tecnológicos.</p>
+            <p>Me interesa trabajar en problemas concretos, aprender buenas prácticas y construir soluciones que puedan mantenerse y evolucionar.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- PROYECTO DESTACADO: SARGAP -->
-    <section id="proyectos" class="section section-alt">
+    <section id="proyectos">
       <div class="container">
-        <h2 class="section-title">Proyecto Destacado</h2>
-
-        <article class="project-featured">
-          <div class="project-header">
+        <h2>Proyecto destacado</h2>
+        <article class="card">
+          <div class="project-top">
             <div>
-              <span class="project-tag">Full Stack + IoT • 2026 – Actualidad</span>
-              <h3>SARGAP — Sistema de Acceso y Registro con Gestión de Permisos</h3>
+              <div class="eyebrow">Proyecto académico · 2026</div>
+              <h3>SARGAP — Sistema de Gestión de Accesos y Presentismo</h3>
             </div>
-            <a href="https://github.com/SARGAP" target="_blank" rel="noopener noreferrer" class="btn-primary">
-              Ver Código en GitHub ↗
-            </a>
+            <span class="status">En desarrollo</span>
           </div>
-
-          <p class="project-desc">
-            Plataforma integral diseñada para automatizar el control de accesos y presentismo escolar mediante tecnología RFID. Reemplaza las planillas manuales por validación en tiempo real según roles institucionales y sectores físicos (Laboratorios, Dirección, Preceptoría, Aulas).
-          </p>
-
-          <div class="architecture-grid">
-            <div class="arch-box">
-              <h4>📡 Nodo Embebido (ESP32)</h4>
-              <p>Firmware en C++ (PlatformIO) con lector RFID MFRC522, reloj RTC DS3231 para trazabilidad horaria exacta, alertas audiovisuales y configuración modular vía <code>.env</code>.</p>
+          <p class="project-desc">SARGAP es un proyecto orientado a gestionar accesos y registros de presentismo en un entorno escolar. La propuesta contempla la identificación mediante tarjetas RFID y la aplicación de reglas de acceso según usuarios, roles, horarios y sectores.</p>
+          <div class="architecture">
+            <div class="card">
+              <div class="small-title">01 · Dispositivo</div>
+              <h3>Hardware e IoT</h3>
+              <p>Lectura de identificadores RFID y comunicación del evento hacia el sistema.</p>
             </div>
-            <div class="arch-box">
-              <h4>⚙️ API REST (Java / Spring Boot)</h4>
-              <p>Backend en arquitectura cliente-servidor con validación de permisos granulares por sala, control de duplicados y persistencia relacional en <strong>PostgreSQL</strong>.</p>
+            <div class="card">
+              <div class="small-title">02 · Lógica de aplicación</div>
+              <h3>Backend y datos</h3>
+              <p>Gestión de usuarios, permisos y registros mediante una API y una base de datos relacional.</p>
             </div>
-            <div class="arch-box">
-              <h4>💻 Panel Web (HTML / CSS / JS)</h4>
-              <p>Interfaz responsiva y accesible con auditoría de ingresos en vivo, captura automática de tarjetas escaneadas y gestión CRUD completa de usuarios y permisos.</p>
+            <div class="card">
+              <div class="small-title">03 · Interfaz</div>
+              <h3>Panel web</h3>
+              <p>Interfaz para consultar información y administrar los datos del sistema.</p>
             </div>
           </div>
-
-          <div class="tech-pills">
-            <span>Java</span>
-            <span>Spring Boot</span>
-            <span>PostgreSQL</span>
-            <span>C++ / ESP32</span>
-            <span>PlatformIO</span>
-            <span>JavaScript</span>
-            <span>HTML5 & CSS3</span>
-            <span>Git & GitHub</span>
+          <div class="note"><strong>Importante:</strong> esta descripción presenta el objetivo y los componentes previstos del proyecto. Antes de publicar, especificá qué funcionalidades están implementadas, cuáles están en desarrollo y cuáles siguen siendo planificadas.</div>
+          <div class="tag-row">
+            <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span>
+            <span class="tag">ESP32</span><span class="tag">C/C++</span><span class="tag">HTML</span>
+            <span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Git</span>
           </div>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/MateoDiLello/SARGAP" target="_blank" rel="noopener noreferrer">Ver repositorio de SARGAP</a>
+          </div>
+        </article>
+        <!-- Agregá capturas, un diagrama real de arquitectura y una sección con TU contribución. -->
+      </div>
+    </section>
+
+    <section class="section-alt" id="conocimientos">
+      <div class="container">
+        <h2>Conocimientos y herramientas</h2>
+        <p>Esta sección debe reflejar tecnologías que realmente hayas utilizado. Quitá cualquier herramienta sobre la que todavía no puedas explicar un uso concreto.</p>
+        <div class="stack-grid">
+          <article class="card">
+            <h3>Programación y backend</h3>
+            <p>Java · APIs REST · SQL · PostgreSQL</p>
+          </article>
+          <article class="card">
+            <h3>Desarrollo web</h3>
+            <p>HTML · CSS · JavaScript</p>
+          </article>
+          <article class="card">
+            <h3>Electrónica e IoT</h3>
+            <p>Electrónica analógica y digital · Microcontroladores · C/C++ · ESP32</p>
+          </article>
+          <article class="card">
+            <h3>Herramientas</h3>
+            <p>Git · GitHub · Linux · IntelliJ IDEA</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacion">
+      <div class="container">
+        <h2>Formación</h2>
+        <article class="card">
+          <h3>Tecnicatura en Electrónica</h3>
+          <p><strong>E.E.S.T. N.º 3 “15 de Septiembre”</strong></p>
+          <p>2021 – 2027 · Egreso previsto: 2027</p>
+          <p>Formación técnica en electrónica, circuitos, sistemas digitales y microcontroladores.</p>
+        </article>
+        <article class="card">
+          <h3>Proximamente</h3>
+          <p><strong>FIUBA</strong></p>
+          <p>2028... </p>
+          <p>Ingeniería en Informática.</p>
         </article>
       </div>
     </section>
+    
 
-    <!-- STACK TECNOLÓGICO -->
-    <section id="stack" class="section">
-      <div class="container">
-        <h2 class="section-title">Stack Tecnológico</h2>
-        <div class="stack-grid">
-          <div class="card stack-card">
-            <h3>Backend & Datos</h3>
-            <p>Java • Spring Boot • APIs REST • Spring Data JPA • PostgreSQL • SQL</p>
-          </div>
-          <div class="card stack-card">
-            <h3>Frontend Web</h3>
-            <p>HTML5 • CSS3 • JavaScript (ES6+) • Diseño Responsivo • Accesibilidad</p>
-          </div>
-          <div class="card stack-card">
-            <h3>IoT & Embebidos</h3>
-            <p>C • C++ • ESP32 • PlatformIO • Arduino IDE • Protocolos I2C / SPI / HTTP</p>
-          </div>
-          <div class="card stack-card">
-            <h3>Electrónica & Herramientas</h3>
-            <p>Diseño de PCB • Electrónica Analógica/Digital • Git • GitHub • Linux • IntelliJ</p>
-          </div>
+    <section class="section-alt" id="contacto">
+      <div class="container contact">
+        <div>
+          <h2>Contacto</h2>
+          <p>Para oportunidades de pasantías, trainee o proyectos tecnológicos:</p>
+          <p><a href="mailto:dilellomateonicolas@gmail.com">dilellomateonicolas@gmail.com</a></p>
+          <p><a href="#">+54 11 3274 0859</a></p>
         </div>
-      </div>
-    </section>
-
-    <!-- CONTACTO -->
-    <section id="contacto" class="section section-alt">
-      <div class="container contact-box">
-        <h2>¿Hablamos?</h2>
-        <p>Estoy abierto a oportunidades de pasantías, puestos Junior/Trainee o proyectos tecnológicos.</p>
-        <div class="contact-links">
-          <a href="mailto:dilellomateonicolas@gmail.com" class="btn-primary">dilellomateonicolas@gmail.com</a>
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-secondary">GitHub</a>
-          <a href="tel:+541132740859" class="btn-secondary">+54 (11) 3274-0859</a>
+        <div class="actions">
+          <a class="button primary" href="mailto:dilellomateonicolas@gmail.com">Escribirme</a>
+          <a class="button" href="https://github.com/MateoDiLello" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <!-- Agregar LinkedIn solo cuando tengas la URL pública correcta. -->
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>© 2026 Mateo Di Lello • Béccar, Buenos Aires, Argentina.</p>
+  <footer>
+    <div class="container"><p>© 2026 Mateo Di Lello · Buenos Aires, Argentina.</p></div>
   </footer>
-
 </body>
 </html>

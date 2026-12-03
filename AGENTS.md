@@ -1,0 +1,1 @@
+Rule: When modifying a file, group all changes into a single comprehensive edit or full file write instead of multiple small sequential edits.
